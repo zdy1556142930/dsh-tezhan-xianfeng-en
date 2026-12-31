@@ -1,0 +1,12 @@
+{
+  "_note": "Tezhan Vanguard has no President and exactly one Tezhan expert. This example uses provider/model IDs available on the machine where it was written. On another computer, call tezhan_en_routes first and replace them with real registered routes. No credentials are included.",
+  "expert": {
+    "id": "educator",
+    "role": "Tezhan expert (technical teaching and verification)",
+    "skills": ["task triage", "task decomposition", "concept breakdown", "fact-checking", "self-review", "synthesis"],
+    "knowledge": ["software engineering education", "Git fundamentals", "official-documentation verification", "evidence grading and citation practice"],
+    "discipline": "software engineering",
+    "tech_stack": ["Git", "Git CLI"],
+    "model": { "provider": "deepseek-official", "model": "deepseek-v4-pro", "reasoning_effort": "high" }
+  }
+}
